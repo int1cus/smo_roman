@@ -1,0 +1,15 @@
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.csproj.AssemblyReference.cache
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\bin\Debug\Экзамен_МатМод_СМО.exe.config
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\bin\Debug\Экзамен_МатМод_СМО.exe
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\bin\Debug\Экзамен_МатМод_СМО.pdb
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\MainWindow.baml
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\MainWindow.g.cs
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\App.g.cs
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО_MarkupCompile.cache
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.g.resources
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.Properties.Resources.resources
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.csproj.GenerateResource.cache
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.csproj.CoreCompileInputs.cache
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.exe
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.pdb
+C:\Users\Study\source\repos\Экзамен_МатМод_СМО\obj\Debug\Экзамен_МатМод_СМО.exe.config
